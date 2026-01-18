@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"> 
+  
+  <title>AI 安全哨兵</title>
+  <style>
+    body { width: 300px; font-family: sans-serif; }
+    #addressInput { width: 95%; margin-bottom: 5px; }
+    #result { margin-top: 10px; font-weight: bold; }
+    .high-risk { color: red; }
+    .low-risk { color: green; }
+  </style>
+</head>
+<body>
+  <h3>AI 地址安全查询</h3>
+  <input type="text" id="addressInput" placeholder="输入以太坊地址...">
+  <button id="checkButton">查询</button>
+  <div id="result"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+/* sentry_styles.css */
+
+.sentry-high-risk-tag {
+    color: #D8000C; /* 深红色文字 */
+    background-color: #FFD2D2; /* 淡红色背景 */
+    border: 1px solid #D8000C;
+    padding: 2px 5px;
+    margin-left: 5px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 12px;
+    /* 确保它显示在前面 */
+    z-index: 99999; 
+    display: inline-block;
+  }

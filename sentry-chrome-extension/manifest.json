@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Web3 AI 安全哨兵",
+  "version": "1.0",
+  "description": "实时查询以太坊地址的AI风险评分。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png" 
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://etherscan.io/*",
+        "https://sepolia.etherscan.io/*"
+      ],
+      "js": ["content.js"],
+      "css": ["sentry_styles.css"]
+    }
+  ]
+}
